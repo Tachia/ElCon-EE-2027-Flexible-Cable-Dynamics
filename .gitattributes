@@ -1,4 +1,4 @@
-* text=auto
+* -text
 *.npz -text
 *.pt -text
 *.gz -text
