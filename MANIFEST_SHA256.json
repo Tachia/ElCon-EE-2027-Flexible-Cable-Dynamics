@@ -196,8 +196,8 @@
     "sha256": "196737ee800b83af4dde28041fafab14731762640d340866926bdf45f74589f6"
   },
   "docs/PUBLISHING.md": {
-    "bytes": 1508,
-    "sha256": "b8c0020c5e0e70a44babaf2e1de1a84507e4e7e7217a0c7fd4c5aca15225591a"
+    "bytes": 2111,
+    "sha256": "9e786b996f6c1eddc66ffb98b7bac8f205d2787f179720151555bf53d01453a5"
   },
   "docs/VALIDATE_Coupled_Sensitivity.csv": {
     "bytes": 4194,
@@ -620,8 +620,8 @@
     "sha256": "2c06caf9eb6092b279e61ad6f1b44223274f0584bdfb0b7ac69e3bda3805df2a"
   },
   "LICENSE_STATUS.md": {
-    "bytes": 401,
-    "sha256": "60c60ff512e3b3dda849483fa00f794ecf8afbd91ed77229238806550de898b2"
+    "bytes": 447,
+    "sha256": "b815e0f3f2d66894d12ef8669c3f42c909f65a73ad7e2b948e42cfd1794c03d5"
   },
   "notebooks/ElCon_EE_2027_Checkpoint2_Master_Kaggle.ipynb": {
     "bytes": 10273,

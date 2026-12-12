@@ -11,4 +11,12 @@ GitHub permits regular Git files below 100 MiB and release assets below 2 GiB. T
 - https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github
 - https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases
 
-No repository, upload, tag or public deposit is created by this local preparation.
+## Public access record
+
+Repository: https://github.com/Tachia/ElCon-EE-2027-Flexible-Cable-Dynamics
+
+Review release: https://github.com/Tachia/ElCon-EE-2027-Flexible-Cable-Dynamics/releases/tag/v1.0.0-review
+
+Data asset: https://github.com/Tachia/ElCon-EE-2027-Flexible-Cable-Dynamics/releases/download/v1.0.0-review/ElCon_EE_2027_Reproducibility_Data.zip
+
+The public review release is supplied for access and verification while the author metadata, license selection and final manuscript declarations await proofreading. The checklist above describes the remaining final-publication workflow. GitHub hosting does not create a DOI or establish permanent archival preservation.
