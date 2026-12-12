@@ -1,0 +1,142 @@
+{
+  "frame": "world; platform pose and moments about O",
+  "anchors_m": [
+    [
+      -7.5,
+      -5.5,
+      6.0
+    ],
+    [
+      -7.5,
+      -5.5,
+      6.0
+    ],
+    [
+      -7.5,
+      5.5,
+      6.0
+    ],
+    [
+      -7.5,
+      5.5,
+      6.0
+    ],
+    [
+      7.5,
+      5.5,
+      6.0
+    ],
+    [
+      7.5,
+      5.5,
+      6.0
+    ],
+    [
+      7.5,
+      -5.5,
+      6.0
+    ],
+    [
+      7.5,
+      -5.5,
+      6.0
+    ]
+  ],
+  "platform_attachments_m": [
+    [
+      0.5,
+      -0.5,
+      0.0
+    ],
+    [
+      -0.5,
+      0.5,
+      1.0
+    ],
+    [
+      -0.5,
+      -0.5,
+      0.0
+    ],
+    [
+      0.5,
+      0.5,
+      1.0
+    ],
+    [
+      -0.5,
+      0.5,
+      0.0
+    ],
+    [
+      0.5,
+      -0.5,
+      1.0
+    ],
+    [
+      0.5,
+      0.5,
+      0.0
+    ],
+    [
+      -0.5,
+      -0.5,
+      1.0
+    ]
+  ],
+  "mass_kg": 79.0,
+  "gravity_m_s2": 9.81,
+  "body_com_offset_m": [
+    0.0,
+    -0.0949367088607595,
+    0.0
+  ],
+  "inertia_about_O_kg_m2": [
+    [
+      62.0,
+      -0.32,
+      -0.02
+    ],
+    [
+      -0.32,
+      60.0,
+      4.5
+    ],
+    [
+      -0.02,
+      4.5,
+      22.0
+    ]
+  ],
+  "inertia_about_COM_kg_m2": [
+    [
+      61.287974683544306,
+      -0.32,
+      -0.02
+    ],
+    [
+      -0.32,
+      60.0,
+      4.5
+    ],
+    [
+      -0.02,
+      4.5,
+      21.287974683544302
+    ]
+  ],
+  "cable_EA_N": 339000.0,
+  "line_density_kg_m": 0.0685,
+  "ordinary_command_limits_N": [
+    150.0,
+    1500.0
+  ],
+  "reference_tension_N": 400.0,
+  "cable_pull_rating_N": 4150.0,
+  "catenary_endpoint_tolerance_m": 1e-05,
+  "qp_solver": "SciPy lsq_linear, trf, tolerance 1e-8, max_iter 120",
+  "qp_force_scale_N": 774.99,
+  "qp_moment_scale_Nm": 774.99,
+  "qp_tension_scale_N": 1000,
+  "actuator_model": "nominal elastic command-to-rest-length map at each plant step"
+}

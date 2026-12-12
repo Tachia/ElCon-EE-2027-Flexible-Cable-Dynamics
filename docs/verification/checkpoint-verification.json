@@ -1,0 +1,122 @@
+[
+  {
+    "file": "models/global_gru_seed11.pt",
+    "finite": true,
+    "strict_architecture_match": true,
+    "parameters": 309798
+  },
+  {
+    "file": "models/global_gru_seed22.pt",
+    "finite": true,
+    "strict_architecture_match": true,
+    "parameters": 309798
+  },
+  {
+    "file": "models/global_gru_seed33.pt",
+    "finite": true,
+    "strict_architecture_match": true,
+    "parameters": 309798
+  },
+  {
+    "file": "models/global_gru_seed44.pt",
+    "finite": true,
+    "strict_architecture_match": true,
+    "parameters": 309798
+  },
+  {
+    "file": "models/global_gru_seed55.pt",
+    "finite": true,
+    "strict_architecture_match": true,
+    "parameters": 309798
+  },
+  {
+    "file": "models/initial/global_gru_seed11.pt",
+    "finite": true,
+    "strict_architecture_match": true,
+    "parameters": 309798
+  },
+  {
+    "file": "models/initial/global_gru_seed22.pt",
+    "finite": true,
+    "strict_architecture_match": true,
+    "parameters": 309798
+  },
+  {
+    "file": "models/initial/global_gru_seed33.pt",
+    "finite": true,
+    "strict_architecture_match": true,
+    "parameters": 309798
+  },
+  {
+    "file": "models/initial/global_gru_seed44.pt",
+    "finite": true,
+    "strict_architecture_match": true,
+    "parameters": 309798
+  },
+  {
+    "file": "models/initial/global_gru_seed55.pt",
+    "finite": true,
+    "strict_architecture_match": true,
+    "parameters": 309798
+  },
+  {
+    "file": "models/initial/memoryless_seed11.pt",
+    "finite": true,
+    "strict_architecture_match": true,
+    "parameters": 101478
+  },
+  {
+    "file": "models/initial/memoryless_seed22.pt",
+    "finite": true,
+    "strict_architecture_match": true,
+    "parameters": 101478
+  },
+  {
+    "file": "models/initial/memoryless_seed33.pt",
+    "finite": true,
+    "strict_architecture_match": true,
+    "parameters": 101478
+  },
+  {
+    "file": "models/initial/memoryless_seed44.pt",
+    "finite": true,
+    "strict_architecture_match": true,
+    "parameters": 101478
+  },
+  {
+    "file": "models/initial/memoryless_seed55.pt",
+    "finite": true,
+    "strict_architecture_match": true,
+    "parameters": 101478
+  },
+  {
+    "file": "models/memoryless_seed11.pt",
+    "finite": true,
+    "strict_architecture_match": true,
+    "parameters": 101478
+  },
+  {
+    "file": "models/memoryless_seed22.pt",
+    "finite": true,
+    "strict_architecture_match": true,
+    "parameters": 101478
+  },
+  {
+    "file": "models/memoryless_seed33.pt",
+    "finite": true,
+    "strict_architecture_match": true,
+    "parameters": 101478
+  },
+  {
+    "file": "models/memoryless_seed44.pt",
+    "finite": true,
+    "strict_architecture_match": true,
+    "parameters": 101478
+  },
+  {
+    "file": "models/memoryless_seed55.pt",
+    "finite": true,
+    "strict_architecture_match": true,
+    "parameters": 101478
+  }
+]

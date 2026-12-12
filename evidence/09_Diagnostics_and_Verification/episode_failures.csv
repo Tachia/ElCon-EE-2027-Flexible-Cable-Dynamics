@@ -1,0 +1,3 @@
+block,scenario,trial,method,completed,reason,record
+test,boundary_constraints,20966037,catenary_qp,False,wrench_condition_limit,data/test/boundary_constraints/20966037_catenary_qp.commit.json
+test,boundary_constraints,20966037,residual_qp,False,wrench_condition_limit,data/test/boundary_constraints/20966037_residual_qp.commit.json

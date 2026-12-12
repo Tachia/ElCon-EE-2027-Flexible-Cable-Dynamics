@@ -1,0 +1,5 @@
+{
+  "crossover_Hz": 2.5,
+  "used_frozen_fallback": false,
+  "denominator_floor_N": 1e-09
+}

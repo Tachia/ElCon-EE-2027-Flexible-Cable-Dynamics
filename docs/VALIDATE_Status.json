@@ -1,0 +1,17 @@
+{
+  "status": "completed",
+  "mode": "VALIDATE",
+  "scientific_evidence": false,
+  "expected_episodes": 30,
+  "completed_episodes": 30,
+  "all_scientific_gates_passed": false,
+  "failed_scientific_gates": [
+    "slow_fast_physics_separation",
+    "ordinary_qp_slack_p95",
+    "controller_latency_50Hz",
+    "meaningful_dynamic_tracking_wins",
+    "pooled_dynamic_tracking_gain",
+    "statistically_supported_dynamic_gain",
+    "dynamic_band_vibration_reduction"
+  ]
+}

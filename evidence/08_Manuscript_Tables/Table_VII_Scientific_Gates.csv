@@ -1,0 +1,19 @@
+gate,passed,detail
+slow_fast_physics_separation,True,"(0.1598008321034014, 0.9894641324557658, 41.637997392513256)"
+history_model_improves_fast_residual_prediction,False,"(np.float64(88.73072358753708), np.float64(92.16850510627164))"
+proposed_all_trials_complete,True,120/120
+constraint_stress_activates_bounds,True,0.44565625000000003
+no_command_bound_violation,True,0.0
+actual_cables_taut,True,152.89328712976487
+actual_tension_below_rating,True,930.4049126973574
+compensation_saturation_rare,True,0.0
+true_catenary_residual,True,8.171363797248574e-11
+ordinary_qp_slack_p95,False,0.7054708100747321
+controller_latency_50Hz,False,24.5348910001212
+boundary_latency_below_25ms,True,22.27437249975992
+nominal_non_degradation,True,-0.09809051026677912
+slow_uncertainty_noninferior_to_dob,True,0.3192518613540529
+meaningful_dynamic_tracking_wins,False,0
+pooled_dynamic_tracking_gain,False,"(np.float64(-6.0134676101884486), np.float64(-7.403494574897401), np.float64(-4.82001527803675))"
+statistically_supported_dynamic_gain,False,1.0
+dynamic_band_vibration_reduction,False,"{'transition_chirp': np.float64(9.7100282332565), 'fast_dynamics': np.float64(6.873610944547863), 'mixed_disturbance': np.float64(2.128137442632366)}"

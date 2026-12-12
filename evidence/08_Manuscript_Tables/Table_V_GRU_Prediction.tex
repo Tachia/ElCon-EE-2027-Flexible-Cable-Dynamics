@@ -1,0 +1,15 @@
+\begin{table*}[t]
+\centering
+\caption{Mean force-vector RMSE over model seeds. Positive change favors GRU over zero.}
+\label{tab:table_v_gru_prediction}
+\begin{tabular}{lrrrr}
+\hline
+Split & Zero (N) & MLP (N) & GRU (N) & Change (\%) \\
+\hline
+IID & 27.32 & 41.35 & 32.79 & -20.01 \\
+Transient & 1.08 & 10.89 & 6.57 & -506.12 \\
+Frequency OOD & 92.17 & 93.08 & 88.73 & +3.73 \\
+Parameter OOD & 27.30 & 33.83 & 29.84 & -9.31 \\
+\hline
+\end{tabular}
+\end{table*}

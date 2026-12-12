@@ -1,0 +1,16 @@
+\begin{table*}[t]
+\centering
+\caption{Boundary stress. RMSE in metres and condition numbers dimensionless.}
+\label{tab:table_vi_boundary_stress}
+\begin{tabular}{lrrrrr}
+\hline
+Method & Complete & Complete RMSE & Failure-aware & Active (\%) & Rejected cond. \\
+\hline
+Catenary & 19/20 & 0.393 & 0.473 & 44.7 & 577.8 \\
+DOB & 20/20 & 0.403 & 0.403 & 44.6 & -- \\
+GRU & 19/20 & 0.403 & 0.481 & 45.0 & 3255.4 \\
+DOB+GRU & 20/20 & 0.412 & 0.412 & 45.0 & -- \\
+Split & 20/20 & 0.403 & 0.403 & 44.6 & -- \\
+\hline
+\end{tabular}
+\end{table*}

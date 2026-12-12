@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering
+\caption{Controller settings with shared nominal catenary compensation and bounded allocation.}
+\label{tab:table_ii_controllers}
+\begin{tabular}{lrrr}
+\hline
+Method & DOB (Hz) & GRU term & HP (Hz) \\
+\hline
+Catenary & -- & None & -- \\
+DOB & 1.0 & None & -- \\
+GRU & -- & Full GRU & -- \\
+DOB+GRU & 1.0 & Full GRU & -- \\
+Split & 2.5 & High-pass GRU & 2.5 \\
+\hline
+\end{tabular}
+\end{table}

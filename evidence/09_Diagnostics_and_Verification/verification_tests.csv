@@ -1,0 +1,17 @@
+test,value,limit,passed
+nominal_wrench_matrix_rank,6.0,== 6,True
+max_catenary_endpoint_residual_m,2.076989614851529e-13,<1e-5,True
+static_translation_balance_m_s2,4.90760795614447e-10,<1e-7,True
+static_rotation_balance_rad_s2,3.3404089775345314e-10,<1e-7,True
+L2_to_L1_zero_modal_force_error_N,4.0194366942304644e-14,<1e-10,True
+first_mode_frequency_Hz,3.7387244635984054,0.5<f<20,True
+modal_free_decay_ratio,0.02193083689313989,<0.25,True
+modal_time_step_relative_RMS,0.049650825651726474,<0.08,True
+modal_truncation_relative_RMS,0.0062840767703658635,<0.08,True
+trajectory_max_speed_mps,0.7703027062580081,<3.0,True
+trajectory_max_accel_mps2,4.644522650216015,<6.0,True
+braking_max_speed_mps,0.8153514274088788,<3.0,True
+braking_max_accel_mps2,3.968097326239477,<6.0,True
+rigid_inverse_forward_consistency,1.125738863082952e-15,<1e-9,True
+catenary_solver_stress_failures,0.0,== 0,True
+catenary_solver_stress_max_residual_m,3.3829234413516573e-12,<1e-5,True

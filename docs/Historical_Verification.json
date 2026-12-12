@@ -1,0 +1,21 @@
+{
+  "source": "FINAL-slow-fast-composite-2026-10-31",
+  "episodes": 600,
+  "compared_fields": [
+    "primary_pos_rmse",
+    "pos_rmse",
+    "vibration_bandpower_m2",
+    "failure_aware_pos_rmse",
+    "episode_completed",
+    "actual_tension_max",
+    "qp_slack_p95"
+  ],
+  "model_checkpoints": 10,
+  "model_predictions": 44,
+  "historical_history_stride": 2,
+  "archived_paired_statistics_match": true,
+  "historical_gates_match": 18,
+  "original_best_fixed_method": "dob_qp",
+  "max_absolute_metric_difference": 1.1102230246251565e-16,
+  "max_absolute_prediction_metric_difference": 3.7781072643738867e-06
+}

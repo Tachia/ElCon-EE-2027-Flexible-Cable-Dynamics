@@ -1,0 +1,8 @@
+split,trajectories,steps_per_trajectory,samples,family,region,param_mode,attempts,rejected,acceptance_rate
+train,64,600,38400,multisine/ellipse,interior,iid,64,0,1.0
+val,12,600,7200,multisine/ellipse,intermediate,iid,12,0,1.0
+gate_val,6,600,3600,multisine/braking,intermediate,iid,6,0,1.0
+test_iid,12,600,7200,multisine/ellipse,intermediate,iid,13,1,0.9230769230769231
+transient,8,600,4800,braking,intermediate,iid,8,0,1.0
+ood_freq,8,600,4800,chirp,intermediate,iid,16,8,0.5
+ood_param,8,600,4800,multisine,intermediate,ood_param,8,0,1.0

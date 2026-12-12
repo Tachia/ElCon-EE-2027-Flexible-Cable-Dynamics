@@ -1,0 +1,722 @@
+[
+  {
+    "scenario": "nominal",
+    "seed": 20961031,
+    "max_reference_speed_mps": 0.7484867013542151,
+    "max_reference_acceleration_mps2": 0.9518889334177372
+  },
+  {
+    "scenario": "nominal",
+    "seed": 20961032,
+    "max_reference_speed_mps": 0.4574666895940325,
+    "max_reference_acceleration_mps2": 0.581919428261947
+  },
+  {
+    "scenario": "nominal",
+    "seed": 20961033,
+    "max_reference_speed_mps": 0.45145913377958674,
+    "max_reference_acceleration_mps2": 0.44462727510870814
+  },
+  {
+    "scenario": "nominal",
+    "seed": 20961034,
+    "max_reference_speed_mps": 0.4387070365670851,
+    "max_reference_acceleration_mps2": 0.6236410608029492
+  },
+  {
+    "scenario": "nominal",
+    "seed": 20961035,
+    "max_reference_speed_mps": 0.3595274308164492,
+    "max_reference_acceleration_mps2": 0.35916797790977184
+  },
+  {
+    "scenario": "nominal",
+    "seed": 20961036,
+    "max_reference_speed_mps": 0.45367622360696686,
+    "max_reference_acceleration_mps2": 0.5241701222696067
+  },
+  {
+    "scenario": "nominal",
+    "seed": 20961037,
+    "max_reference_speed_mps": 1.016517699432584,
+    "max_reference_acceleration_mps2": 1.7653269299018006
+  },
+  {
+    "scenario": "nominal",
+    "seed": 20961038,
+    "max_reference_speed_mps": 0.8368769634661006,
+    "max_reference_acceleration_mps2": 1.0061718343457036
+  },
+  {
+    "scenario": "nominal",
+    "seed": 20961039,
+    "max_reference_speed_mps": 0.5476422559162406,
+    "max_reference_acceleration_mps2": 0.5905695465852913
+  },
+  {
+    "scenario": "nominal",
+    "seed": 20961040,
+    "max_reference_speed_mps": 0.6604243221375931,
+    "max_reference_acceleration_mps2": 0.7340051671452065
+  },
+  {
+    "scenario": "nominal",
+    "seed": 20961041,
+    "max_reference_speed_mps": 0.9312330994347615,
+    "max_reference_acceleration_mps2": 1.457883797923556
+  },
+  {
+    "scenario": "nominal",
+    "seed": 20961042,
+    "max_reference_speed_mps": 0.812734250711365,
+    "max_reference_acceleration_mps2": 1.237806111296993
+  },
+  {
+    "scenario": "nominal",
+    "seed": 20961043,
+    "max_reference_speed_mps": 0.370784508857411,
+    "max_reference_acceleration_mps2": 0.5346647889731035
+  },
+  {
+    "scenario": "nominal",
+    "seed": 20961044,
+    "max_reference_speed_mps": 0.7577722879896929,
+    "max_reference_acceleration_mps2": 1.02239128237476
+  },
+  {
+    "scenario": "nominal",
+    "seed": 20961045,
+    "max_reference_speed_mps": 0.51167680987701,
+    "max_reference_acceleration_mps2": 0.4561994661396836
+  },
+  {
+    "scenario": "nominal",
+    "seed": 20961046,
+    "max_reference_speed_mps": 0.681755235299835,
+    "max_reference_acceleration_mps2": 1.034717020085944
+  },
+  {
+    "scenario": "nominal",
+    "seed": 20961047,
+    "max_reference_speed_mps": 0.7813130182374807,
+    "max_reference_acceleration_mps2": 0.9905727751843287
+  },
+  {
+    "scenario": "nominal",
+    "seed": 20961048,
+    "max_reference_speed_mps": 0.3035595901217597,
+    "max_reference_acceleration_mps2": 0.29157841778442306
+  },
+  {
+    "scenario": "nominal",
+    "seed": 20961049,
+    "max_reference_speed_mps": 0.6440174175302597,
+    "max_reference_acceleration_mps2": 0.5524993014661059
+  },
+  {
+    "scenario": "nominal",
+    "seed": 20961050,
+    "max_reference_speed_mps": 0.5196496632672528,
+    "max_reference_acceleration_mps2": 0.627266985305813
+  },
+  {
+    "scenario": "slow_uncertainty",
+    "seed": 20962031,
+    "max_reference_speed_mps": 0.7864116391127624,
+    "max_reference_acceleration_mps2": 1.040272367587224
+  },
+  {
+    "scenario": "slow_uncertainty",
+    "seed": 20962032,
+    "max_reference_speed_mps": 0.37020454246800116,
+    "max_reference_acceleration_mps2": 0.350803751492034
+  },
+  {
+    "scenario": "slow_uncertainty",
+    "seed": 20962033,
+    "max_reference_speed_mps": 0.44434029691133525,
+    "max_reference_acceleration_mps2": 0.4735460681039728
+  },
+  {
+    "scenario": "slow_uncertainty",
+    "seed": 20962034,
+    "max_reference_speed_mps": 0.5807815366904417,
+    "max_reference_acceleration_mps2": 0.5664786675939542
+  },
+  {
+    "scenario": "slow_uncertainty",
+    "seed": 20962035,
+    "max_reference_speed_mps": 0.22001900088545986,
+    "max_reference_acceleration_mps2": 0.10589413886478449
+  },
+  {
+    "scenario": "slow_uncertainty",
+    "seed": 20962036,
+    "max_reference_speed_mps": 0.5135623545163116,
+    "max_reference_acceleration_mps2": 0.5666936334287151
+  },
+  {
+    "scenario": "slow_uncertainty",
+    "seed": 20962037,
+    "max_reference_speed_mps": 0.3022525919861263,
+    "max_reference_acceleration_mps2": 0.21507273955439124
+  },
+  {
+    "scenario": "slow_uncertainty",
+    "seed": 20962038,
+    "max_reference_speed_mps": 0.5528013032768574,
+    "max_reference_acceleration_mps2": 0.7374734671111024
+  },
+  {
+    "scenario": "slow_uncertainty",
+    "seed": 20962039,
+    "max_reference_speed_mps": 0.3922930534975132,
+    "max_reference_acceleration_mps2": 0.3409747670274514
+  },
+  {
+    "scenario": "slow_uncertainty",
+    "seed": 20962040,
+    "max_reference_speed_mps": 0.31946551202076223,
+    "max_reference_acceleration_mps2": 0.2750946793627037
+  },
+  {
+    "scenario": "slow_uncertainty",
+    "seed": 20962041,
+    "max_reference_speed_mps": 0.37751169289515124,
+    "max_reference_acceleration_mps2": 0.29212851545482066
+  },
+  {
+    "scenario": "slow_uncertainty",
+    "seed": 20962042,
+    "max_reference_speed_mps": 0.4948400171112084,
+    "max_reference_acceleration_mps2": 0.5192250647181808
+  },
+  {
+    "scenario": "slow_uncertainty",
+    "seed": 20962043,
+    "max_reference_speed_mps": 0.39196625742986385,
+    "max_reference_acceleration_mps2": 0.2681444683756146
+  },
+  {
+    "scenario": "slow_uncertainty",
+    "seed": 20962044,
+    "max_reference_speed_mps": 0.6554870653191774,
+    "max_reference_acceleration_mps2": 0.6919648743300616
+  },
+  {
+    "scenario": "slow_uncertainty",
+    "seed": 20962045,
+    "max_reference_speed_mps": 0.3042575173931057,
+    "max_reference_acceleration_mps2": 0.28902912715981416
+  },
+  {
+    "scenario": "slow_uncertainty",
+    "seed": 20962046,
+    "max_reference_speed_mps": 0.5036934778318323,
+    "max_reference_acceleration_mps2": 0.5636238522571654
+  },
+  {
+    "scenario": "slow_uncertainty",
+    "seed": 20962047,
+    "max_reference_speed_mps": 0.4658745957200289,
+    "max_reference_acceleration_mps2": 0.40642940923067383
+  },
+  {
+    "scenario": "slow_uncertainty",
+    "seed": 20962048,
+    "max_reference_speed_mps": 0.2825982406832352,
+    "max_reference_acceleration_mps2": 0.1295875857892844
+  },
+  {
+    "scenario": "slow_uncertainty",
+    "seed": 20962049,
+    "max_reference_speed_mps": 0.43903859449127114,
+    "max_reference_acceleration_mps2": 0.3942626441495343
+  },
+  {
+    "scenario": "slow_uncertainty",
+    "seed": 20962050,
+    "max_reference_speed_mps": 0.5437719863859417,
+    "max_reference_acceleration_mps2": 0.7157825612493471
+  },
+  {
+    "scenario": "transition_chirp",
+    "seed": 20963031,
+    "max_reference_speed_mps": 0.711660229517864,
+    "max_reference_acceleration_mps2": 4.9520450334412764
+  },
+  {
+    "scenario": "transition_chirp",
+    "seed": 20963032,
+    "max_reference_speed_mps": 0.3975578777270219,
+    "max_reference_acceleration_mps2": 4.85012794951268
+  },
+  {
+    "scenario": "transition_chirp",
+    "seed": 20963033,
+    "max_reference_speed_mps": 0.39499609416251014,
+    "max_reference_acceleration_mps2": 5.024612637093955
+  },
+  {
+    "scenario": "transition_chirp",
+    "seed": 20963034,
+    "max_reference_speed_mps": 0.34785293245922316,
+    "max_reference_acceleration_mps2": 4.208395899711191
+  },
+  {
+    "scenario": "transition_chirp",
+    "seed": 20963035,
+    "max_reference_speed_mps": 0.4623481916990475,
+    "max_reference_acceleration_mps2": 4.570057201936418
+  },
+  {
+    "scenario": "transition_chirp",
+    "seed": 20963036,
+    "max_reference_speed_mps": 0.32185672689830347,
+    "max_reference_acceleration_mps2": 5.15292393003762
+  },
+  {
+    "scenario": "transition_chirp",
+    "seed": 20963037,
+    "max_reference_speed_mps": 0.3636835386722713,
+    "max_reference_acceleration_mps2": 5.409352881090228
+  },
+  {
+    "scenario": "transition_chirp",
+    "seed": 20963038,
+    "max_reference_speed_mps": 0.6338199211566135,
+    "max_reference_acceleration_mps2": 4.242471807913691
+  },
+  {
+    "scenario": "transition_chirp",
+    "seed": 20963039,
+    "max_reference_speed_mps": 0.5207389851627511,
+    "max_reference_acceleration_mps2": 4.350930733942533
+  },
+  {
+    "scenario": "transition_chirp",
+    "seed": 20963040,
+    "max_reference_speed_mps": 0.6668624423446584,
+    "max_reference_acceleration_mps2": 4.722841288791257
+  },
+  {
+    "scenario": "transition_chirp",
+    "seed": 20963041,
+    "max_reference_speed_mps": 0.36672627887449283,
+    "max_reference_acceleration_mps2": 4.512122704859687
+  },
+  {
+    "scenario": "transition_chirp",
+    "seed": 20963042,
+    "max_reference_speed_mps": 0.7637198443736263,
+    "max_reference_acceleration_mps2": 5.495044726050958
+  },
+  {
+    "scenario": "transition_chirp",
+    "seed": 20963043,
+    "max_reference_speed_mps": 0.5215055196468013,
+    "max_reference_acceleration_mps2": 5.421828052840125
+  },
+  {
+    "scenario": "transition_chirp",
+    "seed": 20963044,
+    "max_reference_speed_mps": 0.5189058213323596,
+    "max_reference_acceleration_mps2": 4.891773705462021
+  },
+  {
+    "scenario": "transition_chirp",
+    "seed": 20963045,
+    "max_reference_speed_mps": 0.44731795531415114,
+    "max_reference_acceleration_mps2": 4.618976522752633
+  },
+  {
+    "scenario": "transition_chirp",
+    "seed": 20963046,
+    "max_reference_speed_mps": 0.6446685441090406,
+    "max_reference_acceleration_mps2": 4.877173273733029
+  },
+  {
+    "scenario": "transition_chirp",
+    "seed": 20963047,
+    "max_reference_speed_mps": 0.3164486188951596,
+    "max_reference_acceleration_mps2": 5.061346881559894
+  },
+  {
+    "scenario": "transition_chirp",
+    "seed": 20963048,
+    "max_reference_speed_mps": 0.544508171114239,
+    "max_reference_acceleration_mps2": 4.4555378988950185
+  },
+  {
+    "scenario": "transition_chirp",
+    "seed": 20963049,
+    "max_reference_speed_mps": 0.2819827188926015,
+    "max_reference_acceleration_mps2": 5.0712262354559865
+  },
+  {
+    "scenario": "transition_chirp",
+    "seed": 20963050,
+    "max_reference_speed_mps": 0.2884494985453463,
+    "max_reference_acceleration_mps2": 4.938321806969671
+  },
+  {
+    "scenario": "fast_dynamics",
+    "seed": 20964031,
+    "max_reference_speed_mps": 1.0345851758608813,
+    "max_reference_acceleration_mps2": 6.111282899490879
+  },
+  {
+    "scenario": "fast_dynamics",
+    "seed": 20964032,
+    "max_reference_speed_mps": 0.5684125558987244,
+    "max_reference_acceleration_mps2": 4.685733580426086
+  },
+  {
+    "scenario": "fast_dynamics",
+    "seed": 20964033,
+    "max_reference_speed_mps": 0.9622829408355277,
+    "max_reference_acceleration_mps2": 5.729967384323109
+  },
+  {
+    "scenario": "fast_dynamics",
+    "seed": 20964034,
+    "max_reference_speed_mps": 0.35923236581795076,
+    "max_reference_acceleration_mps2": 5.024221828991904
+  },
+  {
+    "scenario": "fast_dynamics",
+    "seed": 20964035,
+    "max_reference_speed_mps": 0.7992061551399484,
+    "max_reference_acceleration_mps2": 5.55649933432676
+  },
+  {
+    "scenario": "fast_dynamics",
+    "seed": 20964036,
+    "max_reference_speed_mps": 0.9063649613788692,
+    "max_reference_acceleration_mps2": 5.660683003212682
+  },
+  {
+    "scenario": "fast_dynamics",
+    "seed": 20964037,
+    "max_reference_speed_mps": 0.9510567924758719,
+    "max_reference_acceleration_mps2": 5.627854704286997
+  },
+  {
+    "scenario": "fast_dynamics",
+    "seed": 20964038,
+    "max_reference_speed_mps": 0.6446438859269186,
+    "max_reference_acceleration_mps2": 4.943413548962982
+  },
+  {
+    "scenario": "fast_dynamics",
+    "seed": 20964039,
+    "max_reference_speed_mps": 0.970872279972163,
+    "max_reference_acceleration_mps2": 5.967386038644991
+  },
+  {
+    "scenario": "fast_dynamics",
+    "seed": 20964040,
+    "max_reference_speed_mps": 0.6205144551719391,
+    "max_reference_acceleration_mps2": 4.9240613962186055
+  },
+  {
+    "scenario": "fast_dynamics",
+    "seed": 20964041,
+    "max_reference_speed_mps": 0.49152290997424375,
+    "max_reference_acceleration_mps2": 4.876224863542385
+  },
+  {
+    "scenario": "fast_dynamics",
+    "seed": 20964042,
+    "max_reference_speed_mps": 0.5973893339738848,
+    "max_reference_acceleration_mps2": 5.827968206776118
+  },
+  {
+    "scenario": "fast_dynamics",
+    "seed": 20964043,
+    "max_reference_speed_mps": 0.780994204409923,
+    "max_reference_acceleration_mps2": 4.4551519971630205
+  },
+  {
+    "scenario": "fast_dynamics",
+    "seed": 20964044,
+    "max_reference_speed_mps": 0.792875509027343,
+    "max_reference_acceleration_mps2": 5.589766009128301
+  },
+  {
+    "scenario": "fast_dynamics",
+    "seed": 20964045,
+    "max_reference_speed_mps": 0.9099421264270424,
+    "max_reference_acceleration_mps2": 5.643583828165296
+  },
+  {
+    "scenario": "fast_dynamics",
+    "seed": 20964046,
+    "max_reference_speed_mps": 0.7586178348218495,
+    "max_reference_acceleration_mps2": 5.744833354993507
+  },
+  {
+    "scenario": "fast_dynamics",
+    "seed": 20964047,
+    "max_reference_speed_mps": 1.1925131425708086,
+    "max_reference_acceleration_mps2": 5.504597115470669
+  },
+  {
+    "scenario": "fast_dynamics",
+    "seed": 20964048,
+    "max_reference_speed_mps": 0.7595285521691737,
+    "max_reference_acceleration_mps2": 5.249418955161495
+  },
+  {
+    "scenario": "fast_dynamics",
+    "seed": 20964049,
+    "max_reference_speed_mps": 1.0158253875204195,
+    "max_reference_acceleration_mps2": 5.632813864676653
+  },
+  {
+    "scenario": "fast_dynamics",
+    "seed": 20964050,
+    "max_reference_speed_mps": 0.7753849453195273,
+    "max_reference_acceleration_mps2": 5.738913542851529
+  },
+  {
+    "scenario": "mixed_disturbance",
+    "seed": 20965031,
+    "max_reference_speed_mps": 0.5244421241547017,
+    "max_reference_acceleration_mps2": 3.90977191780425
+  },
+  {
+    "scenario": "mixed_disturbance",
+    "seed": 20965032,
+    "max_reference_speed_mps": 0.5584311130346434,
+    "max_reference_acceleration_mps2": 3.6102399038946675
+  },
+  {
+    "scenario": "mixed_disturbance",
+    "seed": 20965033,
+    "max_reference_speed_mps": 0.8760725104718808,
+    "max_reference_acceleration_mps2": 4.261407669613619
+  },
+  {
+    "scenario": "mixed_disturbance",
+    "seed": 20965034,
+    "max_reference_speed_mps": 0.8431559228211976,
+    "max_reference_acceleration_mps2": 4.764905357071357
+  },
+  {
+    "scenario": "mixed_disturbance",
+    "seed": 20965035,
+    "max_reference_speed_mps": 0.6350876332888528,
+    "max_reference_acceleration_mps2": 4.147710071074229
+  },
+  {
+    "scenario": "mixed_disturbance",
+    "seed": 20965036,
+    "max_reference_speed_mps": 0.4085680979061652,
+    "max_reference_acceleration_mps2": 3.990402271384108
+  },
+  {
+    "scenario": "mixed_disturbance",
+    "seed": 20965037,
+    "max_reference_speed_mps": 0.5472764882925372,
+    "max_reference_acceleration_mps2": 4.541099136542719
+  },
+  {
+    "scenario": "mixed_disturbance",
+    "seed": 20965038,
+    "max_reference_speed_mps": 0.6959753056290644,
+    "max_reference_acceleration_mps2": 4.2523262973078495
+  },
+  {
+    "scenario": "mixed_disturbance",
+    "seed": 20965039,
+    "max_reference_speed_mps": 0.6398915771620974,
+    "max_reference_acceleration_mps2": 3.872572635456724
+  },
+  {
+    "scenario": "mixed_disturbance",
+    "seed": 20965040,
+    "max_reference_speed_mps": 0.6178298687366685,
+    "max_reference_acceleration_mps2": 4.21799226903839
+  },
+  {
+    "scenario": "mixed_disturbance",
+    "seed": 20965041,
+    "max_reference_speed_mps": 0.40342984795926423,
+    "max_reference_acceleration_mps2": 3.631779433169833
+  },
+  {
+    "scenario": "mixed_disturbance",
+    "seed": 20965042,
+    "max_reference_speed_mps": 0.6362731318692509,
+    "max_reference_acceleration_mps2": 4.1492784774612375
+  },
+  {
+    "scenario": "mixed_disturbance",
+    "seed": 20965043,
+    "max_reference_speed_mps": 0.687000126740916,
+    "max_reference_acceleration_mps2": 4.06394894017765
+  },
+  {
+    "scenario": "mixed_disturbance",
+    "seed": 20965044,
+    "max_reference_speed_mps": 0.652062718674455,
+    "max_reference_acceleration_mps2": 4.430854197595531
+  },
+  {
+    "scenario": "mixed_disturbance",
+    "seed": 20965045,
+    "max_reference_speed_mps": 0.4958170045988763,
+    "max_reference_acceleration_mps2": 4.220259260485993
+  },
+  {
+    "scenario": "mixed_disturbance",
+    "seed": 20965046,
+    "max_reference_speed_mps": 0.8744607750745836,
+    "max_reference_acceleration_mps2": 4.357649553216404
+  },
+  {
+    "scenario": "mixed_disturbance",
+    "seed": 20965047,
+    "max_reference_speed_mps": 0.48072998965009617,
+    "max_reference_acceleration_mps2": 3.563128777535348
+  },
+  {
+    "scenario": "mixed_disturbance",
+    "seed": 20965048,
+    "max_reference_speed_mps": 0.39980145783027743,
+    "max_reference_acceleration_mps2": 3.831477390564264
+  },
+  {
+    "scenario": "mixed_disturbance",
+    "seed": 20965049,
+    "max_reference_speed_mps": 0.469184497299222,
+    "max_reference_acceleration_mps2": 3.7991629041641013
+  },
+  {
+    "scenario": "mixed_disturbance",
+    "seed": 20965050,
+    "max_reference_speed_mps": 0.3431029254494029,
+    "max_reference_acceleration_mps2": 3.628276843469256
+  },
+  {
+    "scenario": "boundary_constraints",
+    "seed": 20966031,
+    "max_reference_speed_mps": 0.31216794961651,
+    "max_reference_acceleration_mps2": 0.399600984050007
+  },
+  {
+    "scenario": "boundary_constraints",
+    "seed": 20966032,
+    "max_reference_speed_mps": 0.3289038927023127,
+    "max_reference_acceleration_mps2": 0.4845189140183971
+  },
+  {
+    "scenario": "boundary_constraints",
+    "seed": 20966033,
+    "max_reference_speed_mps": 0.36301812000285233,
+    "max_reference_acceleration_mps2": 0.8000249649071625
+  },
+  {
+    "scenario": "boundary_constraints",
+    "seed": 20966034,
+    "max_reference_speed_mps": 0.3660893946604947,
+    "max_reference_acceleration_mps2": 0.5740802291054942
+  },
+  {
+    "scenario": "boundary_constraints",
+    "seed": 20966035,
+    "max_reference_speed_mps": 0.3220711028647323,
+    "max_reference_acceleration_mps2": 0.6991166746487956
+  },
+  {
+    "scenario": "boundary_constraints",
+    "seed": 20966036,
+    "max_reference_speed_mps": 0.39554554936196423,
+    "max_reference_acceleration_mps2": 0.7076052135861884
+  },
+  {
+    "scenario": "boundary_constraints",
+    "seed": 20966037,
+    "max_reference_speed_mps": 0.455233819728311,
+    "max_reference_acceleration_mps2": 0.928011841491401
+  },
+  {
+    "scenario": "boundary_constraints",
+    "seed": 20966038,
+    "max_reference_speed_mps": 0.434186783361856,
+    "max_reference_acceleration_mps2": 0.8239247204283934
+  },
+  {
+    "scenario": "boundary_constraints",
+    "seed": 20966039,
+    "max_reference_speed_mps": 0.2709418551080155,
+    "max_reference_acceleration_mps2": 0.427094685423309
+  },
+  {
+    "scenario": "boundary_constraints",
+    "seed": 20966040,
+    "max_reference_speed_mps": 0.2831989192954951,
+    "max_reference_acceleration_mps2": 0.37047364295026547
+  },
+  {
+    "scenario": "boundary_constraints",
+    "seed": 20966041,
+    "max_reference_speed_mps": 0.46951519300187944,
+    "max_reference_acceleration_mps2": 0.9770530877146536
+  },
+  {
+    "scenario": "boundary_constraints",
+    "seed": 20966042,
+    "max_reference_speed_mps": 0.2708355403859002,
+    "max_reference_acceleration_mps2": 0.45777586203521725
+  },
+  {
+    "scenario": "boundary_constraints",
+    "seed": 20966043,
+    "max_reference_speed_mps": 0.2526869068229468,
+    "max_reference_acceleration_mps2": 0.27702783269121856
+  },
+  {
+    "scenario": "boundary_constraints",
+    "seed": 20966044,
+    "max_reference_speed_mps": 0.300684249025638,
+    "max_reference_acceleration_mps2": 0.44736096005262244
+  },
+  {
+    "scenario": "boundary_constraints",
+    "seed": 20966045,
+    "max_reference_speed_mps": 0.3347589825721618,
+    "max_reference_acceleration_mps2": 0.5794010554431474
+  },
+  {
+    "scenario": "boundary_constraints",
+    "seed": 20966046,
+    "max_reference_speed_mps": 0.314298536556679,
+    "max_reference_acceleration_mps2": 0.36689714293132425
+  },
+  {
+    "scenario": "boundary_constraints",
+    "seed": 20966047,
+    "max_reference_speed_mps": 0.29716475325681546,
+    "max_reference_acceleration_mps2": 0.6516309179591492
+  },
+  {
+    "scenario": "boundary_constraints",
+    "seed": 20966048,
+    "max_reference_speed_mps": 0.37764849266770784,
+    "max_reference_acceleration_mps2": 0.761081148266049
+  },
+  {
+    "scenario": "boundary_constraints",
+    "seed": 20966049,
+    "max_reference_speed_mps": 0.40097529911882274,
+    "max_reference_acceleration_mps2": 0.8106451637618707
+  },
+  {
+    "scenario": "boundary_constraints",
+    "seed": 20966050,
+    "max_reference_speed_mps": 0.4409202531770945,
+    "max_reference_acceleration_mps2": 0.7148645958061425
+  }
+]

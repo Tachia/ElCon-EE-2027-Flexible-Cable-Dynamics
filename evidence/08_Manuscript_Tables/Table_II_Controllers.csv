@@ -1,0 +1,6 @@
+method,nominal_correction,dob_Hz,learned_term,gru_highpass_Hz
+catenary_qp,L1 catenary,,None,
+dob_qp,L1 catenary,1.0,None,
+residual_qp,L1 catenary,,Full GRU,
+always_on_hybrid_qp,L1 catenary,1.0,Full GRU,
+slow_fast_composite_qp,L1 catenary,2.5,High-pass GRU,2.5

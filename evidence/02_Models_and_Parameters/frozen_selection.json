@@ -1,0 +1,8 @@
+{
+  "dob_cutoff_Hz": 1.0,
+  "crossover_Hz": 2.5,
+  "best_fixed_method": "dob_qp",
+  "composite_dob_cutoff_Hz": 2.5,
+  "neutral_primary_comparator": "dob_qp",
+  "selection_uses_held_out": false
+}

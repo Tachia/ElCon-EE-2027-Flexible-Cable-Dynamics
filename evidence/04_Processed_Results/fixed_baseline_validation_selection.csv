@@ -1,0 +1,5 @@
+method,validation_score,selected
+catenary_qp,0.14324377910950842,False
+dob_qp,0.12193222112457491,True
+residual_qp,0.1452780612185097,False
+always_on_hybrid_qp,0.13632224072409724,False

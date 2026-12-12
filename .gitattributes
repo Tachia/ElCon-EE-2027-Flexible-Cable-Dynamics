@@ -1,0 +1,7 @@
+* text=auto
+*.npz -text
+*.pt -text
+*.gz -text
+*.png -text
+*.pdf -text
+*.docx -text

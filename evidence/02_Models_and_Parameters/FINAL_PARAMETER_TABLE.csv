@@ -1,0 +1,69 @@
+parameter,value,unit,meaning,source
+Platform mass,79.0,kg,Platform mass,robot_parameters.json/mass_kg
+Gravity magnitude,9.81,m/s^2,Gravity magnitude,robot_parameters.json/gravity_m_s2
+Axial stiffness EA,339000.0,N,Axial stiffness EA,robot_parameters.json/cable_EA_N
+Cable line density,0.0685,kg/m,Cable line density,robot_parameters.json/line_density_kg_m
+COM offset,"[0.0,-0.0949367088607595,0.0]",m,COM offset,robot_parameters.json/body_com_offset_m
+Inertia about O,"[[62.0,-0.32,-0.02],[-0.32,60.0,4.5],[-0.02,4.5,22.0]]",kg m^2,Inertia about O,robot_parameters.json/inertia_about_O_kg_m2
+Inertia about COM,"[[61.287974683544306,-0.32,-0.02],[-0.32,60.0,4.5],[-0.02,4.5,21.287974683544302]]",kg m^2,Inertia about COM,robot_parameters.json/inertia_about_COM_kg_m2
+Cable pull rating,4150.0,N,Cable pull rating,robot_parameters.json/cable_pull_rating_N
+Catenary endpoint tolerance,1e-05,m,Catenary endpoint tolerance,robot_parameters.json/catenary_endpoint_tolerance_m
+QP force scale,774.99,N,QP force scale,robot_parameters.json/qp_force_scale_N
+QP moment scale,774.99,N m,QP moment scale,robot_parameters.json/qp_moment_scale_Nm
+QP tension scale,1000,N,QP tension scale,robot_parameters.json/qp_tension_scale_N
+QP solver,"SciPy lsq_linear, trf, tolerance 1e-8, max_iter 120",-,QP solver,robot_parameters.json/qp_solver
+Cable 1 anchor,"[-7.5, -5.5, 6.0]",m,World anchor,robot_parameters.json/anchors_m[0]
+Cable 1 attachment,"[0.5, -0.5, 0.0]",m,Body attachment,robot_parameters.json/platform_attachments_m[0]
+Cable 2 anchor,"[-7.5, -5.5, 6.0]",m,World anchor,robot_parameters.json/anchors_m[1]
+Cable 2 attachment,"[-0.5, 0.5, 1.0]",m,Body attachment,robot_parameters.json/platform_attachments_m[1]
+Cable 3 anchor,"[-7.5, 5.5, 6.0]",m,World anchor,robot_parameters.json/anchors_m[2]
+Cable 3 attachment,"[-0.5, -0.5, 0.0]",m,Body attachment,robot_parameters.json/platform_attachments_m[2]
+Cable 4 anchor,"[-7.5, 5.5, 6.0]",m,World anchor,robot_parameters.json/anchors_m[3]
+Cable 4 attachment,"[0.5, 0.5, 1.0]",m,Body attachment,robot_parameters.json/platform_attachments_m[3]
+Cable 5 anchor,"[7.5, 5.5, 6.0]",m,World anchor,robot_parameters.json/anchors_m[4]
+Cable 5 attachment,"[-0.5, 0.5, 0.0]",m,Body attachment,robot_parameters.json/platform_attachments_m[4]
+Cable 6 anchor,"[7.5, 5.5, 6.0]",m,World anchor,robot_parameters.json/anchors_m[5]
+Cable 6 attachment,"[0.5, -0.5, 1.0]",m,Body attachment,robot_parameters.json/platform_attachments_m[5]
+Cable 7 anchor,"[7.5, -5.5, 6.0]",m,World anchor,robot_parameters.json/anchors_m[6]
+Cable 7 attachment,"[0.5, 0.5, 0.0]",m,Body attachment,robot_parameters.json/platform_attachments_m[6]
+Cable 8 anchor,"[7.5, -5.5, 6.0]",m,World anchor,robot_parameters.json/anchors_m[7]
+Cable 8 attachment,"[-0.5, -0.5, 1.0]",m,Body attachment,robot_parameters.json/platform_attachments_m[7]
+Plant step,0.01,s,Rigid and modal integration,experiment_config.json/dt
+Controller period,0.02,s,"QP, DOB and online inference",experiment_config.json/controller_dt
+Modes per cable,8,-,L2 state order,experiment_config.json/n_modes_ref
+History samples,25,-,Contiguous 100 Hz samples,experiment_config.json/history
+History stride,1,samples,Input cadence,experiment_config.json/history_stride
+Reference tension,400.0,N,QP reference,experiment_config.json/Tref_N
+Minimum command,150.0,N,Box lower bound,experiment_config.json/Tmin_nominal_N
+Ordinary maximum command,1500.0,N,Box upper bound,experiment_config.json/Tmax_operating_N
+Stress maximum command,900.0,N,Boundary box upper bound,experiment_config.json/stress_Tmax_N
+QP reference weight,0.02,-,Reference tension penalty,experiment_config.json/qp_lambda_ref
+QP smoothing weight,0.05,-,Previous tension penalty,experiment_config.json/qp_lambda_smooth
+Residual cap,0.5,-,Maximum normalized compensation norm,experiment_config.json/compensation_normalized_cap
+Condition cutoff,500.0,-,Wrench safety envelope,experiment_config.json/control_cond_hard_limit
+Failure penalty,5.0,m,Missing-sample penalty,experiment_config.json/failure_penalty_position_m
+Warmup,1.0,s,Before active tracking,experiment_config.json/warmup_seconds
+Motion window,8.0,s,Active tracking,experiment_config.json/control_seconds
+Transition window starts,4.0,s,Primary metric starts,experiment_config.json/transition_primary_start_s
+Model seeds,"[11, 22, 33, 44, 55]",-,Initialization seeds,experiment_config.json/model_seeds
+Maximum epochs,80,-,Training cap,experiment_config.json/max_epochs
+Early stopping patience,10,epochs,Validation-based stopping,experiment_config.json/patience
+Training batch size,512,-,Full batch size,experiment_config.json/batch_size
+Learning rate,0.0008,-,AdamW,experiment_config.json/learning_rate
+Weight decay,1e-06,-,AdamW,experiment_config.json/weight_decay
+Gradient clip,5.0,-,Norm clipping,experiment_config.json/grad_clip
+Pairs per scenario,20,-,Five methods on each seed,experiment_config.json/control_trials
+Bootstrap draws,4000,-,Paired percentile interval,experiment_config.json/bootstrap_resamples
+dob_cutoff_Hz,1.0,Hz,Validation selection,frozen_selection.json/dob_cutoff_Hz
+crossover_Hz,2.5,Hz,Validation selection,frozen_selection.json/crossover_Hz
+composite_dob_cutoff_Hz,2.5,Hz,Validation selection,frozen_selection.json/composite_dob_cutoff_Hz
+Cable count,8,-,Number of independent commands,robot_parameters.json/anchors_m
+Ordinary plant damping,0.008--0.022,-,Main plant uniform damping except slow uncertainty,control.py/hidden_cable_params
+Slow uncertainty damping,0.008--0.020,-,Main slow-uncertainty plant damping,control.py/hidden_cable_params
+IID identification damping,0.006--0.025,-,Uniform identification damping,identify.py/draw_hidden_params
+Parameter OOD damping,0.002--0.005 or 0.030--0.040,-,Sampled out-of-distribution damping,identify.py/draw_hidden_params
+Cable diameter,0.004,m,Nominal source metadata,physics.py/CABLE_DIAMETER_M
+Kp,"[5.0, 5.0, 6.0]",1/s^2,Diagonal acceleration feedback gain,physics.py/desired_wrench
+Kd,"[4.5, 4.5, 5.0]",1/s,Diagonal acceleration feedback gain,physics.py/desired_wrench
+KpR,"[7.0, 7.0, 6.0]",1/s^2,Diagonal acceleration feedback gain,physics.py/desired_wrench
+KdR,"[4.5, 4.5, 4.0]",1/s,Diagonal acceleration feedback gain,physics.py/desired_wrench

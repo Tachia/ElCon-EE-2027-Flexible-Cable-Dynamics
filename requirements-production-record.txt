@@ -1,0 +1,7 @@
+# Recorded environment, not a portable installation lock.
+# Use the CUDA-enabled PyTorch build supplied by the target Kaggle runtime.
+# Python 3.13.16; Linux x86_64; two Tesla T4 GPUs; CUDA 13.0
+numpy==2.1.3
+scipy==1.16.3
+pandas==2.3.3
+torch==2.11.0+cu130

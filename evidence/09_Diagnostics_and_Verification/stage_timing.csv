@@ -1,0 +1,9 @@
+stage,wall_seconds
+initialization,3.849400002309267e-05
+verification,4.378235032999953
+Experiment A,141.05831177700003
+identification and training,1057.160986727
+validation selection,716.1209992479999
+Experiment B,8018.794935275
+diagnostics,936.3264969849988
+saved-data replay,28.389232223000363
